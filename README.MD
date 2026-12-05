@@ -1,145 +1,135 @@
-<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-<h1 align="center">Hello friend <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-<h3 align="center">My name is Raphael and welcome to my github profile!</h3>
 <div align="center">
-    <img src="https://github.com/raphaelhfrocha/raphael-hfrocha/blob/main/Programmer.png" width="450px">
+
+# Olá, Meu nome é Raphael Rocha! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&random=false&width=520&lines=Desenvolvedor+Full-Stack;Apaixonado+por+tecnologia+%26+crescimento;)](https://git.io/typing-svg)
+
+<img src="https://github.com/raphaelhfRocha/raphaelhfRocha/blob/main/Programmer.png?raw=true" width="280px" alt="Programmer" />
+
+</div>
+
+---
+
+### Sobre mim
+
+- 🎓 &nbsp;Estudando **Sistemas para Internet** com experiência prática na criação de aplicações do mundo real.
+- 💻 &nbsp;Desenvolvedor Full-Stack focado em **.NET / C#**, e **React**
+- 🌱 &nbsp;Em constante aprendizado — atualmente aprofundando conhecimentos em **Clean Architecture**, **DDD**, **Unit Of Word(UOW)**, **Cloud (AWS)**, **Testes Unitários(XUnit)**
+- 🌎 **São Paulo, SP — Brazil**
+
+---
+
+### 🌐 Portfólio
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🔗_Acesse_meu_Portfólio-000000?style=for-the-badge)](https://raphael-rocha-portifolio.vercel.app/)
+
+</div>
+
+Meu portfólio pessoal onde apresento meus projetos, habilidades e experiência como **Desenvolvedor Backend .NET & Full-Stack**. Construído para mostrar na prática o que sei fazer, desde APIs REST com Clean Architecture até aplicações completas com frontend moderno.
+
+---
+
+### Stacks tecnológicas
+
+**Linguagens**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+**Frontend**
+
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend & Frameworks**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+**Banco de dados**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+**Ferramentas & outros**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white)
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=raphaelhfRocha&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+### Projetos em destaque
+
+| Projeto                                                                                    | Descrição                                               | Tech                        |
+| ------------------------------------------------------------------------------------------ | --------------------------------------------------------- | --------------------------- |
+| [ManifestacaoOuvidoriaAPI](https://github.com/raphaelhfRocha/ManifestacaoOuvidoriaAPI)     | API REST para gestão de denúncias em ouvidoria pública        | Java, Spring Boot, H2       |
+| [CleanArchMvc](https://github.com/raphaelhfRocha/CleanArchMvc)                             | ASP.NET Core MVC com Clean Architecture, DDD, CQRS & JWT | C#, .NET                    |
+| [BusinessRegistrationSystem](https://github.com/raphaelhfRocha/BusinessRegistrationSystem) | Sistema completo de registro de empresas                  | Vue.js, ASP.NET Core, JWT, MySQL |
+| [ControleGastosResidenciais](https://github.com/raphaelhfRocha/ControleGastosResidenciais) | Sistema completo de controle de despesas domésticas                      | .NET Core, ASP.NET Core, React, SQLServer                  |
+| [Project-School](https://github.com/raphaelhfRocha/Project-School)                         | Cadastro de alunos e professores com Vue.js e API .NET   | Vue.js, C#, EF Core, SQLite |
+| [HealthMind](https://github.com/raphaelhfRocha/HealthMind)                                 | Sistema de gestão para psicologia                             | C#, .NET Core, ASP.NET Core, JWT, React, Vite, MongoDB             |
+| [KLLibraryMobile](https://github.com/raphaelhfRocha/KLLibraryMobile)                       | 	Aplicativo de livraria - projeto semestral                  | React Native                |
+
+---
+
+### Conecte comigo👇
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+&logoColor=white)](https://www.linkedin.com/in/raphael-rocha-3b70bb196)
+[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raphaelrochaacft@gmail.com)
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/r_henrique05)
+[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100042335073284)
+
 </div>
 
 <div align="center">
-  <a href="https://github.com/raphaelhfrocha">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=raphaelhfRocha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raphaelhfRocha&layout=compact&langs_count=7&theme=tokyonight">
-</div>
 
-<h2>Skills/competencies:</h2>
-
-<div style="display: inline_block">
-    <img align="center" alt="HTML5" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Javascript" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">     
-  <a href="https://www.typescriptlang.org/">
-    <img align="center" alt="Typescript" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  </a>
-  <a href="https://expressjs.com/pt-br/" >
-    <img align="center" alt="Express.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
-  </a> 
-  <a href="https://www.json.org/json-en.html">
-    <img align="center" alt="Json" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" />
-  </a>     
-  <a href="https://v2.vuejs.org/" >
-    <img align="center" alt="Vue.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg">
-  </a> 
-  <a href="https://firebase.google.com/?hl=pt-br">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original-wordmark.svg"/ align="center" alt="Google Firebase" height="50" width="60" >
-  </a>    
-  <a href="https://laravel.com/" >
-    <img align="center" alt="Laravel" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />
-  </a> 
-  <a href="https://nuxt.com/" >
-    <img align="center" alt="Nuxt.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuxtjs/nuxtjs-original.svg">
-  </a>
-    <a href="https://dotnet.microsoft.com/pt-br/" >
-        <img align="center" alt=".NET Core" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg">
-    </a>
-   <a href="https://learn.microsoft.com/pt-br/dotnet/csharp/">
-     <img align="center" alt="Csharp" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">    
-   </a>
-   <a href="https://br.wordpress.org/">
-     <img  align="center" alt="Wordpress" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg">
-   </a>
-     <img align="center" alt="React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-   <a href="https://angular.dev/" >
-     <img align="center" alt="Angular" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
-   </a>
-   <a href="https://nodejs.org/en" >
-       <img align="center" alt="Node.js" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-    </a>
-   <a href="https://vitejs.dev/" >
-      <img align="center" alt="npm" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" />
-   </a>     
-   <a href="https://www.npmjs.com/" >
-       <img align="center" alt="npm" height="50" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg">
-    </a>
-    <a href="https://yarnpkg.com/">
-        <img align="center" alt="yarn" height="70" width="80" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original-wordmark.svg">
-    </a>
-    <a href="https://www.mongodb.com/">
-        <img align="center" alt="MongoDB" height="40" width="50"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg">
-    </a>
-    <a href="https://www.python.org/" >
-        <img align="center" alt="Python" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    </a>
-   <a href="https://www.oracle.com/br/" >
-      <img align="center" alt="Oracle" height="80" width="90" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg">
-   </a>
-  <a href="https://www.mysql.com/" >
-      <img align="center" alt="MySQL" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg">
-    </a>
-   <a href="https://learn.microsoft.com/pt-BR/training/modules/introduction-to-sql-server-2022/">
-     <img align="center" alt="SQLServer" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" />
-   </a>
-  <a href="https://www.sqlite.org/index.html" >
-      <img align="center" alt="SQLite" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg">
-    </a>
-  <a href="https://azure.microsoft.com/pt-br/?msockid=257a5995188a63ae0c9d4ffc19676210" >
-    <img  align="center" alt="Azure" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original-wordmark.svg" />
-  </a>
-  <a href="https://azure.microsoft.com/pt-br/products/devops/?msockid=1ff8d3bccc9a616c2681c52dcde360c1" >
-    <img  align="center" alt="Azure DevOps" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" />
-  </a>
-  <a href="https://www.php.net/" >
-      <img align="center" alt="PHP" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">         
-    </a>
-    <a href="https://www.java.com/pt-BR/" >
-        <img align="center" alt="Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-    </a>
-    <a href="https://quarkus.io/">
-        <img align="center" alt="Quarkus" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quarkus/quarkus-original.svg">
-    </a>
-    <a href="https://spring.io/">
-       <img align="center" alt="Spring Framework" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg">          
-    </a>
-    <a href="https://developer.android.com/studio?hl=pt-br"> 
-        <img align="center" alt="Android Studio" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" />  
-    </a>
-    <a href="https://kotlinlang.org/" >
-       <img align="center" alt="kotlin" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg">          
-    </a>
-    <a href="https://www.arduino.cc/" >
-        <img align="center" alt="Arduino" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg">
-    </a>
-   <a href="https://getbootstrap.com/" >
-       <img align="center" alt="Bootstrap" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg">
-    </a>
-   <a href="https://vuetifyjs.com/en/" >
-        <img align="center" alt="Vuetify" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuetify/vuetify-original.svg">  
-    </a>
-   <a href="https://www.figma.com/">
-      <img align="center" alt="Figma" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">     
-   </a>
-<a href="https://git-scm.com/" >
-    <img align="center" alt="Git" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-</a>
-<img align="center" alt="Github" height="40" width="50" src="https://img.icons8.com/?size=256&id=106567&format=png">
-</div>
-<br>
-<h2>Contacts/social networks:</h2>
-          
-<div>
-  <a href = "https://www.facebook.com/profile.php?id=100042335073284"><img src="https://img.shields.io/badge/-Facebook-%230077B5?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/r_henrique05" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:raphaelrochaacft@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/raphael-rocha-3b70bb196" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
-
-
-</body>
-</html>
-
-
-## 
+##
 
 ![Snake Animation](https://raw.githubusercontent.com/rafaballerini/rafaballerini/8082840dd4c64b2b8df9e2dc23b1730bbf0c0e73/github-contribution-grid-snake.svg)
 
-## 
+##
 
+</div>
